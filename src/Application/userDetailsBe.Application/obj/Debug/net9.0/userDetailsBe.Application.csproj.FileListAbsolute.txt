@@ -1,0 +1,15 @@
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Application\userDetailsBe.Application\bin\Debug\net9.0\userDetailsBe.Application.deps.json
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Application\userDetailsBe.Application\bin\Debug\net9.0\userDetailsBe.Application.dll
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Application\userDetailsBe.Application\bin\Debug\net9.0\userDetailsBe.Application.pdb
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Application\userDetailsBe.Application\bin\Debug\net9.0\userDetailsBe.Domain.dll
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Application\userDetailsBe.Application\bin\Debug\net9.0\userDetailsBe.Domain.pdb
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Application\userDetailsBe.Application\obj\Debug\net9.0\userDetailsBe.Application.csproj.AssemblyReference.cache
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Application\userDetailsBe.Application\obj\Debug\net9.0\userDetailsBe.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Application\userDetailsBe.Application\obj\Debug\net9.0\userDetailsBe.Application.AssemblyInfoInputs.cache
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Application\userDetailsBe.Application\obj\Debug\net9.0\userDetailsBe.Application.AssemblyInfo.cs
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Application\userDetailsBe.Application\obj\Debug\net9.0\userDetailsBe.Application.csproj.CoreCompileInputs.cache
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Application\userDetailsBe.Application\obj\Debug\net9.0\userDeta.1AB6758B.Up2Date
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Application\userDetailsBe.Application\obj\Debug\net9.0\userDetailsBe.Application.dll
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Application\userDetailsBe.Application\obj\Debug\net9.0\refint\userDetailsBe.Application.dll
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Application\userDetailsBe.Application\obj\Debug\net9.0\userDetailsBe.Application.pdb
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Application\userDetailsBe.Application\obj\Debug\net9.0\ref\userDetailsBe.Application.dll

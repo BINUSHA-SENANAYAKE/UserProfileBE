@@ -1,0 +1,11 @@
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Domain\userDetailsBe.Domain\bin\Debug\net9.0\userDetailsBe.Domain.deps.json
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Domain\userDetailsBe.Domain\bin\Debug\net9.0\userDetailsBe.Domain.dll
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Domain\userDetailsBe.Domain\bin\Debug\net9.0\userDetailsBe.Domain.pdb
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Domain\userDetailsBe.Domain\obj\Debug\net9.0\userDetailsBe.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Domain\userDetailsBe.Domain\obj\Debug\net9.0\userDetailsBe.Domain.AssemblyInfoInputs.cache
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Domain\userDetailsBe.Domain\obj\Debug\net9.0\userDetailsBe.Domain.AssemblyInfo.cs
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Domain\userDetailsBe.Domain\obj\Debug\net9.0\userDetailsBe.Domain.csproj.CoreCompileInputs.cache
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Domain\userDetailsBe.Domain\obj\Debug\net9.0\userDetailsBe.Domain.dll
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Domain\userDetailsBe.Domain\obj\Debug\net9.0\refint\userDetailsBe.Domain.dll
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Domain\userDetailsBe.Domain\obj\Debug\net9.0\userDetailsBe.Domain.pdb
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Domain\userDetailsBe.Domain\obj\Debug\net9.0\ref\userDetailsBe.Domain.dll

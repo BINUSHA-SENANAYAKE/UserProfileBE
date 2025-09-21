@@ -1,0 +1,12 @@
+﻿{
+  "profiles": {
+    "userDetailsBe.WebApi": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": true,
+      "launchUrl": "swagger", // <─ this opens Swagger, not "/"
+      "applicationUrl": "http://localhost:5241", // keep your port or change to 5000
+      "environmentVariables": { "ASPNETCORE_ENVIRONMENT": "Development" }
+    }
+  }
+}
