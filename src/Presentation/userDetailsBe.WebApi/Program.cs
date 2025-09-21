@@ -1,53 +1,52 @@
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
+using Microsoft.EntityFrameworkCore;
+using userDetailsBe.Infrastructure;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
-// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
-builder.Services.AddOpenApi();
+// MVC controllers + Swagger UI
+builder.Services.AddControllers();
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
 
-builder.Services.AddControllers();              // for [ApiController] controllers
-builder.Services.AddEndpointsApiExplorer();     // discover endpoints for Swagger
-builder.Services.AddSwaggerGen();               // generate Swagger/OpenAPI
+// EF Core DbContext
+builder.Services.AddDbContext<ApplicationDbContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
-if (app.Environment.IsDevelopment())
-{
-    app.MapOpenApi();
-}
+// Swagger UI at /swagger (always on; you can wrap in if (app.Environment.IsDevelopment()) if desired)
+app.UseSwagger();
+app.UseSwaggerUI();
 
+// Example minimal endpoint (optional)
 var summaries = new[]
 {
-    "Freezing", "Bracing", "Chilly", "Cool", "Mild", "Warm", "Balmy", "Hot", "Sweltering", "Scorching"
+    "Freezing","Bracing","Chilly","Cool","Mild","Warm","Balmy","Hot","Sweltering","Scorching"
 };
 
 app.MapGet("/weatherforecast", () =>
 {
-    var forecast =  Enumerable.Range(1, 5).Select(index =>
-        new WeatherForecast
-        (
+    var forecast = Enumerable.Range(1, 5).Select(index =>
+        new WeatherForecast(
             DateOnly.FromDateTime(DateTime.Now.AddDays(index)),
             Random.Shared.Next(-20, 55),
             summaries[Random.Shared.Next(summaries.Length)]
-        ))
-        .ToArray();
+        )
+    ).ToArray();
+
     return forecast;
 })
 .WithName("GetWeatherForecast");
 
-app.UseSwagger();
-app.UseSwaggerUI();
-
 app.MapControllers();
 
-// helpful redirect so "/" works
+// redirect root to Swagger so "/" doesn’t 404
 app.MapGet("/", () => Results.Redirect("/swagger"));
-app.Run();
 
+app.Run();
 
 record WeatherForecast(DateOnly Date, int TemperatureC, string? Summary)
 {

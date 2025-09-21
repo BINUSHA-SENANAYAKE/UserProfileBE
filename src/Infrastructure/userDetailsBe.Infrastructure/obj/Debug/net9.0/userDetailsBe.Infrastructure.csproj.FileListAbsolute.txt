@@ -17,3 +17,4 @@ C:\Users\binus\Desktop\Projects\UserProfileBE\src\Infrastructure\userDetailsBe.I
 C:\Users\binus\Desktop\Projects\UserProfileBE\src\Infrastructure\userDetailsBe.Infrastructure\obj\Debug\net9.0\userDetailsBe.Infrastructure.pdb
 C:\Users\binus\Desktop\Projects\UserProfileBE\src\Infrastructure\userDetailsBe.Infrastructure\obj\Debug\net9.0\userDetailsBe.Infrastructure.genruntimeconfig.cache
 C:\Users\binus\Desktop\Projects\UserProfileBE\src\Infrastructure\userDetailsBe.Infrastructure\obj\Debug\net9.0\ref\userDetailsBe.Infrastructure.dll
+C:\Users\binus\Desktop\Projects\UserProfileBE\src\Infrastructure\userDetailsBe.Infrastructure\obj\Debug\net9.0\userDetailsBe.Infrastructure.sourcelink.json
